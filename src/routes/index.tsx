@@ -1,6 +1,6 @@
 import { createFileRoute } from "@tanstack/react-router";
 import { useEffect, useMemo, useState } from "react";
-import { Activity, ArrowDownToLine, ArrowUpRight, BarChart3, BrainCircuit, Check, ChevronDown, CircleHelp, Clock3, Database, FileSpreadsheet, Gauge, LayoutDashboard, LoaderCircle, Menu, Moon, Play, ScanLine, ShieldCheck, Sparkles, Upload, Waves, X } from "lucide-react";
+import { Activity, ArrowDownToLine, ArrowUpRight, BarChart3, BrainCircuit, Check, ChevronDown, CircleHelp, Clock3, Database, Gauge, LayoutDashboard, LoaderCircle, Menu, Moon, Play, ScanLine, ShieldCheck, Sparkles, Upload, Waves, X } from "lucide-react";
 import { Bar, BarChart, CartesianGrid, Cell, ResponsiveContainer, Tooltip, XAxis, YAxis } from "recharts";
 
 export const Route = createFileRoute("/")({ component: SmartMoveApp });
@@ -39,7 +39,6 @@ function SmartMoveApp() {
   }, []);
 
   const selectedSample = useMemo(() => samples.find(s => String(s.id) === sampleId), [samples, sampleId]);
-  const bestMetric = useMemo(() => metrics.reduce<Metric | null>((best, row) => !best || Number(row.f1_macro) > Number(best.f1_macro) ? row : best, null), [metrics]);
 
   async function predictSample() {
     if (!selectedSample) return;
