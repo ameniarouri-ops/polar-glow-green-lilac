@@ -1,0 +1,7 @@
+{
+  "best_score": 0.9162424928340875,
+  "best_params": {
+    "clf__max_depth": 20,
+    "clf__n_estimators": 50
+  }
+}

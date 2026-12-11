@@ -1,0 +1,7 @@
+{
+  "best_score": 0.9228275874923739,
+  "best_params": {
+    "clf__C": 10,
+    "clf__gamma": "scale"
+  }
+}
